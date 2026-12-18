@@ -1,0 +1,19 @@
+{
+  "name": "fxa-dark-bot",
+  "version": "3.7.1",
+  "description": "FXA DARK — Ultimate Telegram Bot | Dark Command Center",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0",
+    "pg": "^8.11.3",
+    "axios": "^1.6.7"
+  },
+  "author": "FXA DARK",
+  "license": "MIT"
+}
