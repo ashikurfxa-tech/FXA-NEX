@@ -1,7 +1,7 @@
 {
   "name": "fxa-dark-bot",
-  "version": "3.7.1",
-  "description": "FXA DARK — Ultimate Telegram Bot | Dark Command Center",
+  "version": "3.8.0",
+  "description": "FXA DARK — Ultimate Telegram Bot | Dark Command Center + FXA PHANTOM",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
